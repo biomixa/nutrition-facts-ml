@@ -1,0 +1,4 @@
+(test
+ (name test_nutrition_facts)
+ (package nutrition-facts)
+ (libraries nutrition-facts))

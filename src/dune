@@ -1,0 +1,3 @@
+(library
+ (name nutrition_facts)
+ (public_name nutrition-facts))
